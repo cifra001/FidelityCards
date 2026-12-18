@@ -68,8 +68,9 @@ jobs:
       - name: Pubblica release firmata
         if: steps.keystore.outputs.signed == 'true'
         run: |
-          cp app/build/outputs/apk/release/app-release.apk "FidelCard-v${VERSION}.apk"
-          cp app/build/outputs/bundle/release/app-release.aab "FidelCard-v${VERSION}.aab"
+          mkdir -p signed
+          cp app/build/outputs/apk/release/app-release.apk "signed/FidelCard-v${VERSION}.apk"
+          cp app/build/outputs/bundle/release/app-release.aab "signed/FidelCard-v${VERSION}.aab"
 
       - uses: softprops/action-gh-release@v2
         if: steps.keystore.outputs.signed == 'true'
@@ -81,8 +82,8 @@ jobs:
             - `.apk`: da installare direttamente sul telefono
             - `.aab`: da caricare su Google Play Console
           files: |
-            FidelCard-v*.apk
-            FidelCard-v*.aab
+            signed/FidelCard-v*.apk
+            signed/FidelCard-v*.aab
 
       - name: Rimuovi keystore
         if: always()
