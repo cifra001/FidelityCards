@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fidelity Cards</string>
+    <string name="nav_subtitle">Manage your loyalty cards</string>
+    <string name="menu">Menu</string>
+    <string name="favorites">Favorites</string>
+    <string name="add_card">Add card</string>
+    <string name="new_card">New Card</string>
+    <string name="select_company">Select company</string>
+    <string name="card_front">Card front</string>
+    <string name="card_back">Card back</string>
+    <string name="back">Back</string>
+    <string name="add_new_card">Add new card</string>
+    <string name="add_back_only">Add back image</string>
+    <string name="update_back">Update back image</string>
+    <string name="card_title">Card title</string>
+    <string name="front_image">Front image</string>
+    <string name="back_image">Back image</string>
+    <string name="btn_add_front">Choose front</string>
+    <string name="btn_add_back">Choose back</string>
+    <string name="image_source">Image source</string>
+    <string name="from_camera">Camera</string>
+    <string name="from_gallery">Gallery</string>
+    <string name="confirm_photo">Confirm photo</string>
+    <string name="use_or_retake">Use this photo or retake?</string>
+    <string name="use_photo">Use photo</string>
+    <string name="retake">Retake</string>
+    <string name="use_anyway">Use anyway</string>
+    <string name="barcode_bad">Barcode not readable</string>
+    <string name="barcode_bad_msg">Barcode not recognised. Retake the photo?</string>
+    <string name="back_mode_title">Back photo mode</string>
+    <string name="back_mode_full">Full card (manual crop)</string>
+    <string name="back_mode_barcode">Barcode/QR (auto crop)</string>
+    <string name="barcode_autocrop_fail">No barcode found in cropped image. Retake?</string>
+    <string name="crop_front">Crop front</string>
+    <string name="crop_back">Crop back</string>
+    <string name="crop_error">Crop error: %s</string>
+    <string name="edit_title">Edit title</string>
+    <string name="change_back">Change back image</string>
+    <string name="share_card">Share card</string>
+    <string name="add_fav">Add to favourites</string>
+    <string name="remove_fav">Remove from favourites</string>
+    <string name="delete_card">Delete card</string>
+    <string name="confirm_delete">Delete card \"%s\"?</string>
+    <string name="language">Change language</string>
+    <string name="backup">Data backup</string>
+    <string name="backup_hint">Use Export CSV to save data and Import CSV to restore it.</string>
+    <string name="export_csv">Export to CSV</string>
+    <string name="import_csv">Import from CSV</string>
+    <string name="import_companies">Import Companies from Admin</string>
+    <string name="companies_import_ok">Companies imported successfully</string>
+    <string name="companies_import_ok_count">%d companies imported successfully</string>
+    <string name="companies_import_empty">No companies found in file</string>
+    <string name="companies_import_already_present">All companies are already present</string>
+    <string name="companies_import_err">Error importing companies</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="card_saved">Card saved</string>
+    <string name="card_updated">Card updated</string>
+    <string name="card_deleted">Card deleted</string>
+    <string name="title_required">Please enter a title</string>
+    <string name="front_required">Please add a front image</string>
+    <string name="back_required">Please add a back image</string>
+    <string name="camera_denied">Camera permission denied</string>
+    <string name="image_error">Error loading image</string>
+    <string name="file_not_found">Image file not found</string>
+    <string name="export_ok">Export completed</string>
+    <string name="export_err">Export error</string>
+    <string name="import_ok">Import completed</string>
+    <string name="import_err">Import error</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="barcode_card_generated">Barcode card image generated successfully</string>
+    <string name="barcode_card_generating">Generating barcode image...</string>
+    <string name="title_changed_title">Name changed</string>
+    <string name="title_changed_msg">You changed the name after loading the back image. If you confirm, you will need to reload the back image.</string>
+    <string name="title_changed_confirm">Confirm and reload</string>
+    <string name="title_changed_revert">Cancel change</string>
+    <string name="back_cleared">Back image removed. Please reload it.</string>
+    <string name="nav_options">Options</string>
+    <string name="nav_coffee">Buy me a coffee</string>
+    <string name="search_hint">Search by name...</string>
+    <string name="options_saved">Options saved</string>
+    <string name="opt_back_full_label">Back Card full</string>
+    <string name="opt_back_full_help">If enabled, you can choose between Full card and Barcode only. If disabled, it always uses Barcode only mode.</string>
+    <string name="browser_not_found">No browser found</string>
+    <string name="coffee_banner_text">Want to buy me a coffee? ☕</string>
+    <string name="nav_feedback">Feedback / Suggestions</string>
+    <string name="opt_separate_gallery_label">Separate gallery</string>
+    <string name="opt_separate_gallery_help">If enabled, asks whether to use the camera or gallery. If disabled, goes directly to the camera.</string>
+    <string name="search_clear">Clear search</string>
+    <string name="nav_backup_restore">Backup / Restore</string>
+    <string name="nav_manual">Manual</string>
+    <string name="opt_show_presets_label">Show preset companies</string>
+    <string name="opt_show_presets_help">If enabled, shows companies created with FidelityAdmin in the Add menu. If disabled, goes directly to New Card.</string>
+    <string name="manual_text">FIDELITY CARDS — MANUAL
+
+🃏 ADD CARD
+Tap the + button at the bottom right. If you have preset companies, choose from the list. Otherwise select "New Card".
+
+📷 BACK PHOTO
+• Back Card full OFF (default): goes directly to camera in barcode-only mode.
+• Back Card full ON: you can choose "Full card" or "Barcode only".
+• Barcode only: the app detects the code and generates an image with company name and barcode.
+
+⭐ FAVORITES
+Long-press a card to add it to favorites. The filter is saved when you reopen the app.
+
+🔍 SEARCH
+Tap the magnifier to search cards by name. It turns yellow when a filter is active.
+
+📤 BACKUP
+Menu → Backup &amp;amp; Restore → Export to CSV to save all cards (images included).
+
+🏢 COMPANIES
+Use FidelityAdmin to create preset companies, then import the JSON file via Menu → Import Companies.
+
+⚙️ OPTIONS
+Customise app behavior: photo mode, gallery, company display.
+
+☕ SUPPORT
+If the app is useful, consider buying me a coffee via Menu → Buy me a coffee.</string>
+    <string name="search_company_hint">Search company...</string>
+    <string name="manual_sec_add_title">Add Card</string>
+    <string name="manual_sec_add_body">Tap the + button at the bottom right. If you have preset companies, choose from the list — you can search by name in the bar at the top. Choose "New Card" to add a custom card.</string>
+    <string name="manual_sec_back_title">Back Photo</string>
+    <string name="manual_sec_back_body">Back Card full OFF (default): goes directly to camera in Barcode only mode.
+Back Card full ON: choose between Full card or Barcode only.
+Barcode only: the app detects the code and generates an image with company name, barcode and numeric value using the company colour.</string>
+    <string name="manual_sec_fav_title">Favorites</string>
+    <string name="manual_sec_fav_body">Long-press a card to access the context menu. Select "Add to favorites" to mark it with a star ⭐. Use the star button at the top right to filter favorites only. The filter is saved when you reopen the app.</string>
+    <string name="manual_sec_search_title">Search</string>
+    <string name="manual_sec_search_body">Tap the magnifier 🔍 icon in the toolbar to open the search bar. Type the card name to filter in real time. The magnifier turns yellow 🟡 when a filter is active. Tap 🗑️ to clear the search. Tap the magnifier again or press Back to close.</string>
+    <string name="manual_sec_backup_title">Backup &amp; Restore</string>
+    <string name="manual_sec_backup_body">Menu → Backup / Restore → Export to CSV: saves all cards (images included as Base64). Import from CSV: restores cards from a previously exported file. If you already have cards, you can choose to delete them all and import, add only the new cards (leaving the existing ones untouched) or keep everything (duplicates become Title 2, Title 3…). Duplicates are recognised by title.</string>
+    <string name="manual_sec_company_title">Preset Companies</string>
+    <string name="manual_sec_company_body">Use the FidelityAdmin app to create preset companies with logos. Export the companies.json file from Admin, then in FidelityCards go to Menu → Import Companies. Companies are also loaded automatically at startup if the file is in Documents/FidelityCards/ (on recent Android versions access may be blocked: in that case use Menu → Import Companies).</string>
+    <string name="manual_sec_options_title">Options</string>
+    <string name="manual_sec_options_body">Back Card full: enable to choose between full card and barcode only.
+Separate gallery: enable to show the Camera/Gallery dialog.
+Show preset companies: enable to show the company list on +.
+Favorites selection is saved automatically.</string>
+    <string name="manual_sec_support_title">Support the Project</string>
+    <string name="manual_sec_support_body">If the app is useful, consider buying me a coffee! Menu → Buy me a coffee → choose an amount (payment is handled by Google Play). You can leave feedback and suggestions from the Feedback / Suggestions menu.</string>
+    <string name="qr_card_generated">QR code card image generated successfully</string>
+    <string name="link_not_configured">Link not configured yet by the developer.</string>
+    <string name="import_mode_title">The file contains %1$d cards. What to do with the ones already stored?</string>
+    <string name="import_mode_replace_all">Delete all %1$d existing cards and import</string>
+    <string name="import_mode_keep_all">Keep all (duplicates become Title 2, Title 3…)</string>
+    <string name="coffee_loading">Connecting to Google Play…</string>
+    <string name="coffee_choose">Buy me a coffee: choose an amount</string>
+    <string name="coffee_unavailable">Google Play is not available or the products are not active yet. Please try again later.</string>
+    <string name="coffee_thanks">Thank you so much for the coffee! ☕</string>
+    <string name="coffee_pending">Payment waiting for confirmation. Thank you in advance!</string>
+    <string name="coffee_failed">Purchase failed. Please try again later.</string>
+    <string name="import_mode_add_new">Add only new cards (%1$d): existing cards are left untouched</string>
+    <string name="import_nothing_new">No new cards: nothing was added.</string>
+</resources>

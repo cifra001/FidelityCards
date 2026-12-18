@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fidelity Cards</string>
+    <string name="nav_subtitle">Gestisci le tue tessere</string>
+    <string name="menu">Menu</string>
+    <string name="favorites">Preferiti</string>
+    <string name="add_card">Aggiungi card</string>
+    <string name="new_card">Nuova Card</string>
+    <string name="select_company">Seleziona azienda</string>
+    <string name="card_front">Fronte card</string>
+    <string name="card_back">Retro card</string>
+    <string name="back">Indietro</string>
+    <string name="add_new_card">Aggiungi nuova card</string>
+    <string name="add_back_only">Aggiungi immagine retro</string>
+    <string name="update_back">Aggiorna immagine retro</string>
+    <string name="card_title">Titolo card</string>
+    <string name="front_image">Immagine fronte</string>
+    <string name="back_image">Immagine retro</string>
+    <string name="btn_add_front">Scegli fronte</string>
+    <string name="btn_add_back">Scegli retro</string>
+    <string name="image_source">Sorgente immagine</string>
+    <string name="from_camera">Fotocamera</string>
+    <string name="from_gallery">Galleria</string>
+    <string name="confirm_photo">Conferma foto</string>
+    <string name="use_or_retake">Usare questa foto o rifotografare?</string>
+    <string name="use_photo">Usa foto</string>
+    <string name="retake">Rifotografa</string>
+    <string name="use_anyway">Usa comunque</string>
+    <string name="barcode_bad">Codice a barre non leggibile</string>
+    <string name="barcode_bad_msg">Il barcode non è stato riconosciuto. Rifotografare?</string>
+    <string name="back_mode_title">Modalità foto retro</string>
+    <string name="back_mode_full">Intera card (ritaglia a mano)</string>
+    <string name="back_mode_barcode">Solo barcode/QR (ritaglio automatico)</string>
+    <string name="barcode_autocrop_fail">Nessun barcode trovato nell\'immagine ritagliata. Rifotografare?</string>
+    <string name="crop_front">Ritaglia fronte</string>
+    <string name="crop_back">Ritaglia retro</string>
+    <string name="crop_error">Errore ritaglio: %s</string>
+    <string name="edit_title">Modifica titolo</string>
+    <string name="change_back">Cambia retro</string>
+    <string name="share_card">Invia card</string>
+    <string name="add_fav">Aggiungi ai preferiti</string>
+    <string name="remove_fav">Rimuovi dai preferiti</string>
+    <string name="delete_card">Elimina card</string>
+    <string name="confirm_delete">Eliminare la card \"%s\"?</string>
+    <string name="language">Cambio lingua</string>
+    <string name="backup">Backup dati</string>
+    <string name="backup_hint">Usa Esporta CSV per salvare i dati e Importa CSV per ripristinarli.</string>
+    <string name="export_csv">Esporta su CSV</string>
+    <string name="import_csv">Importa da CSV</string>
+    <string name="import_companies">Importa Aziende da Admin</string>
+    <string name="companies_import_ok">Aziende importate con successo</string>
+    <string name="companies_import_ok_count">%d aziende importate con successo</string>
+    <string name="companies_import_empty">Nessuna azienda trovata nel file</string>
+    <string name="companies_import_already_present">Tutte le aziende sono già presenti</string>
+    <string name="companies_import_err">Errore durante l\'importazione aziende</string>
+    <string name="about">Informazioni</string>
+    <string name="version">Versione</string>
+    <string name="card_saved">Card salvata</string>
+    <string name="card_updated">Card aggiornata</string>
+    <string name="card_deleted">Card eliminata</string>
+    <string name="title_required">Inserisci il titolo</string>
+    <string name="front_required">Aggiungi l\'immagine fronte</string>
+    <string name="back_required">Aggiungi l\'immagine retro</string>
+    <string name="camera_denied">Permesso fotocamera negato</string>
+    <string name="image_error">Errore caricamento immagine</string>
+    <string name="file_not_found">File immagine non trovato</string>
+    <string name="export_ok">Esportazione completata</string>
+    <string name="export_err">Errore durante l\'esportazione</string>
+    <string name="import_ok">Importazione completata</string>
+    <string name="import_err">Errore durante l\'importazione</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Annulla</string>
+    <string name="save">Salva</string>
+    <string name="delete">Elimina</string>
+    <string name="barcode_card_generated">Immagine barcode generata con successo</string>
+    <string name="barcode_card_generating">Generazione immagine barcode...</string>
+    <string name="title_changed_title">Nome modificato</string>
+    <string name="title_changed_msg">Hai cambiato il nome dopo aver caricato il retro. Se confermi, dovrai ricaricare il retro.</string>
+    <string name="title_changed_confirm">Conferma e ricarica</string>
+    <string name="title_changed_revert">Annulla modifica</string>
+    <string name="back_cleared">Immagine retro rimossa. Ricaricala.</string>
+    <string name="nav_options">Opzioni</string>
+    <string name="nav_coffee">Offrimi un caffè</string>
+    <string name="search_hint">Cerca per nome...</string>
+    <string name="options_saved">Opzioni salvate</string>
+    <string name="opt_back_full_label">Retro Card full</string>
+    <string name="opt_back_full_help">Se attivo, puoi scegliere tra Intera card e Solo barcode. Se disattivo, usa sempre Solo barcode.</string>
+    <string name="browser_not_found">Nessun browser trovato</string>
+    <string name="coffee_banner_text">Vuoi offrirmi un caffè? ☕</string>
+    <string name="nav_feedback">Feedback / Suggerimenti</string>
+    <string name="opt_separate_gallery_label">Galleria separata</string>
+    <string name="opt_separate_gallery_help">Se attivo, chiede se usare la fotocamera o la galleria. Se disattivo, va direttamente alla fotocamera.</string>
+    <string name="search_clear">Cancella ricerca</string>
+    <string name="nav_backup_restore">Backup / Restore</string>
+    <string name="nav_manual">Manuale</string>
+    <string name="opt_show_presets_label">Visualizza aziende predefinite</string>
+    <string name="opt_show_presets_help">Se attivo, mostra le aziende create con FidelityAdmin nel menu Aggiungi. Se disattivo, va direttamente a Nuova Card.</string>
+    <string name="manual_text">FIDELITY CARDS — MANUALE
+
+🃏 AGGIUNGI CARD
+Premi il tasto + in basso a destra. Se hai aziende predefinite, scegli dalla lista. Altrimenti scegli "Nuova Card".
+
+📷 FOTO RETRO
+• Retro Card full OFF (default): va direttamente alla fotocamera in modalità barcode-only.
+• Retro Card full ON: puoi scegliere tra "Intera card" o "Solo barcode".
+• Solo barcode: l\'app rileva il codice e genera automaticamente un\'immagine con nome azienda e barcode.
+
+⭐ PREFERITI
+Tenendo premuto su una card, puoi aggiungerla ai preferiti. Il filtro si conserva alla riapertura dell\'app.
+
+🔍 RICERCA
+Premi la lente per cercare card per nome. La lente diventa gialla quando un filtro è attivo.
+
+📤 BACKUP
+Menu → Backup &amp;amp; Restore → Esporta su CSV per salvare tutte le card (immagini incluse).
+
+🏢 AZIENDE
+Usa FidelityAdmin per creare aziende predefinite, poi importa il file JSON tramite Menu → Importa Aziende.
+
+⚙️ OPZIONI
+Personalizza il comportamento dell\'app: modalità foto, galleria, visualizzazione aziende.
+
+☕ SUPPORTA
+Se l\'app ti è utile, considera di offrirmi un caffè tramite Menu → Offrimi un caffè.</string>
+    <string name="search_company_hint">Cerca azienda...</string>
+    <string name="manual_sec_add_title">Aggiungi Card</string>
+    <string name="manual_sec_add_body">Premi il tasto + in basso a destra. Se hai aziende predefinite, scegli dalla lista — puoi cercare per nome nella barra in cima. Scegli "Nuova Card" per aggiungere una card personalizzata.</string>
+    <string name="manual_sec_back_title">Foto Retro</string>
+    <string name="manual_sec_back_body">Retro Card full OFF (default): va direttamente alla fotocamera in modalità Solo barcode.
+Retro Card full ON: scegli tra Intera card o Solo barcode.
+Solo barcode: l\'app rileva il codice e genera un\'immagine con nome azienda, barcode e valore numerico con il colore dell\'azienda.</string>
+    <string name="manual_sec_fav_title">Preferiti</string>
+    <string name="manual_sec_fav_body">Tieni premuto su una card per accedere al menu contestuale. Seleziona "Aggiungi ai preferiti" per marcala con la stella ⭐. Usa il pulsante stella in alto a destra per filtrare solo i preferiti. Il filtro viene conservato alla riapertura dell\'app.</string>
+    <string name="manual_sec_search_title">Ricerca</string>
+    <string name="manual_sec_search_body">Premi l\'icona lente 🔍 nella toolbar per aprire la barra di ricerca. Scrivi il nome della card per filtrare in tempo reale. La lente diventa gialla 🟡 quando un filtro è attivo. Premi 🗑️ per cancellare la ricerca. Premi di nuovo la lente o il tasto Back per chiudere.</string>
+    <string name="manual_sec_backup_title">Backup &amp; Restore</string>
+    <string name="manual_sec_backup_body">Menu → Backup / Restore → Esporta su CSV: salva tutte le card (incluse le immagini codificate in Base64). Importa da CSV: ripristina le card da un file precedentemente esportato. Se hai già delle card, puoi scegliere se eliminarle tutte e importare, aggiungere solo le card nuove (senza toccare quelle presenti) o mantenerle tutte (i duplicati diventano Titolo 2, Titolo 3…). I duplicati si riconoscono dal titolo.</string>
+    <string name="manual_sec_company_title">Aziende Predefinite</string>
+    <string name="manual_sec_company_body">Usa l\'app FidelityAdmin per creare le aziende predefinite con il logo. Esporta il file companies.json dall\'app Admin, poi in FidelityCards vai su Menu → Importa Aziende. Le aziende vengono anche caricate automaticamente all\'avvio se il file è in Documenti/FidelityCards/ (su Android recenti l\'accesso potrebbe essere bloccato: in tal caso usa Menu → Importa Aziende).</string>
+    <string name="manual_sec_options_title">Opzioni</string>
+    <string name="manual_sec_options_body">Retro Card full: attiva per scegliere tra intera card e solo barcode.
+Galleria separata: attiva per mostrare il dialog Camera/Galleria.
+Visualizza aziende predefinite: attiva per mostrare la lista aziende al tasto +.
+La scelta dei Preferiti viene salvata automaticamente.</string>
+    <string name="manual_sec_support_title">Supporta il Progetto</string>
+    <string name="manual_sec_support_body">Se l\'app ti è utile, considera di offrirmi un caffè! Menu → Offrimi un caffè → scegli un importo (il pagamento avviene tramite Google Play). Puoi lasciare feedback e suggerimenti dal menu Feedback / Suggerimenti.</string>
+    <string name="qr_card_generated">Immagine QR code generata con successo</string>
+    <string name="link_not_configured">Link non ancora configurato dallo sviluppatore.</string>
+    <string name="import_mode_title">Il file contiene %1$d card. Cosa fare con quelle già presenti?</string>
+    <string name="import_mode_replace_all">Elimina tutte le %1$d card presenti e importa</string>
+    <string name="import_mode_keep_all">Mantieni tutte (i duplicati diventano Titolo 2, Titolo 3…)</string>
+    <string name="coffee_loading">Connessione a Google Play…</string>
+    <string name="coffee_choose">Offrimi un caffè: scegli un importo</string>
+    <string name="coffee_unavailable">Google Play non è disponibile oppure i prodotti non sono ancora attivi. Riprova più tardi.</string>
+    <string name="coffee_thanks">Grazie mille per il caffè! ☕</string>
+    <string name="coffee_pending">Pagamento in attesa di conferma. Grazie fin da ora!</string>
+    <string name="coffee_failed">Acquisto non riuscito. Riprova più tardi.</string>
+    <string name="import_mode_add_new">Aggiungi solo le nuove (%1$d): le card già presenti non vengono toccate</string>
+    <string name="import_nothing_new">Nessuna card nuova: non è stato aggiunto nulla.</string>
+</resources>

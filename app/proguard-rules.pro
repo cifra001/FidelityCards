@@ -1,0 +1,4 @@
+-keep class com.fidelity.cards.data.model.** { *; }
+-keepattributes *Annotation*
+-dontwarn javax.annotation.**
+-dontwarn org.slf4j.**

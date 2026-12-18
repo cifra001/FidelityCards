@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="0dp">
+
+        <!-- Header banner -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1565C0"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📖  Fidelity Cards"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/tvManualVersion"
+                android:text="@string/nav_manual"
+                android:textColor="#BBDEFB"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- Content area -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Section: Add Card -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secAdd" />
+
+            <!-- Section: Back Photo -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secBack" />
+
+            <!-- Section: Favorites -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secFav" />
+
+            <!-- Section: Search -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secSearch" />
+
+            <!-- Section: Backup -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secBackup" />
+
+            <!-- Section: Companies -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secCompanies" />
+
+            <!-- Section: Options -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secOptions" />
+
+            <!-- Section: Support -->
+            <include layout="@layout/manual_section"
+                android:id="@+id/secSupport" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/nav_options"
+        android:title="@string/nav_options"
+        android:icon="@drawable/ic_options" />
+
+    <item android:id="@+id/nav_language"
+        android:title="@string/language"
+        android:icon="@drawable/ic_language" />
+
+    <item android:id="@+id/nav_backup_restore"
+        android:title="@string/nav_backup_restore"
+        android:icon="@drawable/ic_backup_restore" />
+
+    <item android:id="@+id/nav_import_companies"
+        android:title="@string/import_companies"
+        android:icon="@drawable/ic_import" />
+
+    <item android:id="@+id/nav_manual"
+        android:title="@string/nav_manual"
+        android:icon="@drawable/ic_manual" />
+
+    <item android:id="@+id/nav_feedback"
+        android:title="@string/nav_feedback"
+        android:icon="@drawable/ic_feedback" />
+
+    <item android:id="@+id/nav_coffee"
+        android:title="@string/nav_coffee"
+        android:icon="@drawable/ic_coffee" />
+
+    <item android:id="@+id/nav_about"
+        android:title="@string/about"
+        android:icon="@drawable/ic_info" />
+
+</menu>

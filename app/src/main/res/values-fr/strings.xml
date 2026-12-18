@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fidelity Cards</string>
+    <string name="nav_subtitle">Gérez vos cartes de fidélité</string>
+    <string name="menu">Menu</string>
+    <string name="favorites">Favoris</string>
+    <string name="add_card">Ajouter une carte</string>
+    <string name="new_card">Nouvelle carte</string>
+    <string name="select_company">Sélectionner une entreprise</string>
+    <string name="card_front">Recto de la carte</string>
+    <string name="card_back">Verso de la carte</string>
+    <string name="back">Retour</string>
+    <string name="add_back_only">Ajouter image verso</string>
+    <string name="update_back">Mettre à jour le verso</string>
+    <string name="add_new_card">Ajouter une nouvelle carte</string>
+    <string name="card_title">Titre de la carte</string>
+    <string name="front_image">Image recto</string>
+    <string name="back_image">Image verso</string>
+    <string name="btn_add_front">Choisir recto</string>
+    <string name="btn_add_back">Choisir verso</string>
+    <string name="image_source">Source image</string>
+    <string name="from_camera">Appareil photo</string>
+    <string name="from_gallery">Galerie</string>
+    <string name="confirm_photo">Confirmer la photo</string>
+    <string name="use_or_retake">Utiliser cette photo ou reprendre?</string>
+    <string name="use_photo">Utiliser la photo</string>
+    <string name="retake">Reprendre</string>
+    <string name="use_anyway">Utiliser quand même</string>
+    <string name="barcode_bad">Code-barres illisible</string>
+    <string name="barcode_bad_msg">Code-barres non reconnu. Reprendre la photo?</string>
+    <string name="back_mode_title">Mode photo verso</string>
+    <string name="back_mode_full">Carte entière (recadrage manuel)</string>
+    <string name="back_mode_barcode">Code-barres/QR (recadrage auto)</string>
+    <string name="barcode_autocrop_fail">Aucun code-barres trouvé. Reprendre la photo?</string>
+    <string name="crop_front">Recadrer recto</string>
+    <string name="crop_back">Recadrer verso</string>
+    <string name="crop_error">Erreur de recadrage: %s</string>
+    <string name="edit_title">Modifier le titre</string>
+    <string name="change_back">Changer le verso</string>
+    <string name="share_card">Partager la carte</string>
+    <string name="add_fav">Ajouter aux favoris</string>
+    <string name="remove_fav">Retirer des favoris</string>
+    <string name="delete_card">Supprimer la carte</string>
+    <string name="confirm_delete">Supprimer la carte \"%s\"?</string>
+    <string name="language">Changer la langue</string>
+    <string name="backup">Sauvegarde des données</string>
+    <string name="backup_hint">Utilisez Exporter CSV pour sauvegarder et Importer CSV pour restaurer.</string>
+    <string name="export_csv">Exporter en CSV</string>
+    <string name="import_csv">Importer depuis CSV</string>
+    <string name="import_companies">Importer entreprises depuis Admin</string>
+    <string name="companies_import_ok">Entreprises importées avec succès</string>
+    <string name="companies_import_ok_count">%d entreprises importées avec succès</string>
+    <string name="companies_import_empty">Aucune entreprise trouvée dans le fichier</string>
+    <string name="companies_import_already_present">Toutes les entreprises sont déjà présentes</string>
+    <string name="companies_import_err">Erreur importation entreprises</string>
+    <string name="about">À propos</string>
+    <string name="version">Version</string>
+    <string name="card_saved">Carte enregistrée</string>
+    <string name="card_updated">Carte mise à jour</string>
+    <string name="card_deleted">Carte supprimée</string>
+    <string name="title_required">Veuillez saisir un titre</string>
+    <string name="front_required">Veuillez ajouter une image recto</string>
+    <string name="back_required">Veuillez ajouter une image verso</string>
+    <string name="camera_denied">Permission caméra refusée</string>
+    <string name="image_error">Erreur chargement image</string>
+    <string name="file_not_found">Fichier image introuvable</string>
+    <string name="export_ok">Export terminé</string>
+    <string name="export_err">Erreur export</string>
+    <string name="import_ok">Import terminé</string>
+    <string name="import_err">Erreur import</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="delete">Supprimer</string>
+    <string name="barcode_card_generated">Image code-barres générée avec succès</string>
+    <string name="barcode_card_generating">Génération de l\'image code-barres...</string>
+    <string name="title_changed_title">Nom modifié</string>
+    <string name="title_changed_msg">Vous avez changé le nom après avoir chargé l\'image verso. Si vous confirmez, vous devrez recharger l\'image verso.</string>
+    <string name="title_changed_confirm">Confirmer et recharger</string>
+    <string name="title_changed_revert">Annuler la modification</string>
+    <string name="back_cleared">Image verso supprimée. Veuillez la recharger.</string>
+    <string name="nav_options">Options</string>
+    <string name="nav_coffee">Offre-moi un café</string>
+    <string name="search_hint">Rechercher par nom...</string>
+    <string name="options_saved">Options enregistrées</string>
+    <string name="opt_back_full_label">Verso carte complet</string>
+    <string name="opt_back_full_help">Si activé, vous pouvez choisir entre Carte entière et Code-barres/QR. Si désactivé, utilise toujours Code-barres uniquement.</string>
+    <string name="browser_not_found">Aucun navigateur trouvé</string>
+    <string name="coffee_banner_text">Tu veux m\'offrir un café ? ☕</string>
+    <string name="nav_feedback">Commentaires / Suggestions</string>
+    <string name="opt_separate_gallery_label">Galerie séparée</string>
+    <string name="opt_separate_gallery_help">Si activé, demande si utiliser la caméra ou la galerie. Si désactivé, va directement à la caméra.</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="nav_backup_restore">Backup / Restore</string>
+    <string name="nav_manual">Manuel</string>
+    <string name="opt_show_presets_label">Afficher les entreprises prédéfinies</string>
+    <string name="opt_show_presets_help">Si activé, affiche les entreprises créées avec FidelityAdmin dans le menu Ajouter. Si désactivé, va directement à Nouvelle carte.</string>
+    <string name="manual_text">FIDELITY CARDS — MANUEL
+
+🃏 AJOUTER UNE CARTE
+Appuyez sur le bouton + en bas à droite.
+
+📷 PHOTO VERSO
+• Verso complet OFF: va directement à la caméra en mode code-barres.
+• Verso complet ON: choix entre Carte entière ou Code-barres/QR.
+
+⭐ FAVORIS
+Appui long sur une carte pour la mettre en favoris. Le filtre est conservé.
+
+🔍 RECHERCHE
+Appuyez sur la loupe pour rechercher par nom.
+
+📤 BACKUP
+Menu → Backup &amp;amp; Restore → Exporter en CSV.
+
+⚙️ OPTIONS
+Personnalisez le comportement de l\'application.</string>
+    <string name="search_company_hint">Rechercher une entreprise...</string>
+    <string name="manual_sec_add_title">Ajouter une carte</string>
+    <string name="manual_sec_add_body">Appuyez sur le bouton + en bas à droite. Si vous avez des entreprises prédéfinies, choisissez dans la liste — vous pouvez rechercher par nom. Choisissez "Nouvelle carte" pour une carte personnalisée.</string>
+    <string name="manual_sec_back_title">Photo verso</string>
+    <string name="manual_sec_back_body">Verso complet OFF: va directement à la caméra en mode Code-barres/QR.
+Vers complet ON: choisir entre Carte entière ou Code-barres/QR.
+Code-barres/QR: l\'app génère une image avec le nom, code-barres et valeur.</string>
+    <string name="manual_sec_fav_title">Favoris</string>
+    <string name="manual_sec_fav_body">Appui long sur une carte pour accéder au menu contextuel. Sélectionnez "Ajouter aux favoris" pour la marquer d\'une étoile ⭐. Le filtre est conservé à la réouverture.</string>
+    <string name="manual_sec_search_title">Recherche</string>
+    <string name="manual_sec_search_body">Appuyez sur la loupe 🔍 pour ouvrir la barre de recherche. La loupe devient jaune 🟡 quand un filtre est actif. 🗑️ pour effacer.</string>
+    <string name="manual_sec_backup_title">Backup &amp; Restore</string>
+    <string name="manual_sec_backup_body">Menu → Backup / Restore → Exporter en CSV: sauvegarde toutes les cartes. Importer depuis CSV: restaure les cartes. Si des cartes existent déjà, vous pouvez choisir de toutes les supprimer et d\'importer, d\'ajouter seulement les nouvelles cartes (sans toucher aux existantes) ou de tout garder (les doublons deviennent Titre 2, Titre 3…). Les doublons sont reconnus par le titre.</string>
+    <string name="manual_sec_company_title">Entreprises prédéfinies</string>
+    <string name="manual_sec_company_body">Utilisez FidelityAdmin pour créer des entreprises. Exportez companies.json puis dans FidelityCards Menu → Importer entreprises.</string>
+    <string name="manual_sec_options_title">Options</string>
+    <string name="manual_sec_options_body">Verso complet: activer pour choisir entre carte entière et code-barres.
+Galerie séparée: activer pour afficher le dialog Caméra/Galerie.
+Afficher entreprises prédéfinies: activer pour la liste d\'entreprises.</string>
+    <string name="manual_sec_support_title">Soutenir le projet</string>
+    <string name="manual_sec_support_body">Si l\'app est utile, offrez-moi un café! Menu → Offre-moi un café → choisissez un montant (le paiement passe par Google Play).</string>
+    <string name="qr_card_generated">Image de carte QR générée avec succès</string>
+    <string name="link_not_configured">Lien pas encore configuré par le développeur.</string>
+    <string name="import_mode_title">Le fichier contient %1$d cartes. Que faire des cartes déjà présentes ?</string>
+    <string name="import_mode_replace_all">Supprimer les %1$d cartes existantes et importer</string>
+    <string name="import_mode_keep_all">Tout garder (les doublons deviennent Titre 2, Titre 3…)</string>
+    <string name="coffee_loading">Connexion à Google Play…</string>
+    <string name="coffee_choose">Offre-moi un café : choisis un montant</string>
+    <string name="coffee_unavailable">Google Play n\'est pas disponible ou les produits ne sont pas encore actifs. Réessayez plus tard.</string>
+    <string name="coffee_thanks">Merci beaucoup pour le café ! ☕</string>
+    <string name="coffee_pending">Paiement en attente de confirmation. Merci d\'avance !</string>
+    <string name="coffee_failed">Achat échoué. Réessayez plus tard.</string>
+    <string name="import_mode_add_new">Ajouter seulement les nouvelles (%1$d) : les cartes existantes ne sont pas modifiées</string>
+    <string name="import_nothing_new">Aucune nouvelle carte : rien n\'a été ajouté.</string>
+</resources>

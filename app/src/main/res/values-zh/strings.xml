@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">会员卡</string>
+    <string name="nav_subtitle">管理您的会员卡</string>
+    <string name="menu">菜单</string>
+    <string name="favorites">收藏</string>
+    <string name="add_card">添加卡片</string>
+    <string name="new_card">新卡片</string>
+    <string name="select_company">选择公司</string>
+    <string name="card_front">卡片正面</string>
+    <string name="card_back">卡片背面</string>
+    <string name="back">返回</string>
+    <string name="add_new_card">添加新卡片</string>
+    <string name="add_back_only">添加背面图片</string>
+    <string name="update_back">更新背面图片</string>
+    <string name="card_title">卡片标题</string>
+    <string name="front_image">正面图片</string>
+    <string name="back_image">背面图片</string>
+    <string name="btn_add_front">选择正面</string>
+    <string name="btn_add_back">选择背面</string>
+    <string name="image_source">图片来源</string>
+    <string name="from_camera">相机</string>
+    <string name="from_gallery">相册</string>
+    <string name="confirm_photo">确认照片</string>
+    <string name="use_or_retake">使用此照片还是重拍？</string>
+    <string name="use_photo">使用照片</string>
+    <string name="retake">重拍</string>
+    <string name="use_anyway">仍然使用</string>
+    <string name="barcode_bad">条形码不可读</string>
+    <string name="barcode_bad_msg">未识别条形码。重拍照片？</string>
+    <string name="back_mode_title">背面照片模式</string>
+    <string name="back_mode_full">完整卡片（手动裁剪）</string>
+    <string name="back_mode_barcode">仅条形码（自动裁剪）</string>
+    <string name="barcode_autocrop_fail">在裁剪图片中未找到条形码。重拍？</string>
+    <string name="crop_front">裁剪正面</string>
+    <string name="crop_back">裁剪背面</string>
+    <string name="crop_error">裁剪错误：%s</string>
+    <string name="edit_title">编辑标题</string>
+    <string name="change_back">更换背面图片</string>
+    <string name="share_card">分享卡片</string>
+    <string name="add_fav">添加到收藏</string>
+    <string name="remove_fav">从收藏中移除</string>
+    <string name="delete_card">删除卡片</string>
+    <string name="confirm_delete">删除卡片"%s"？</string>
+    <string name="language">更改语言</string>
+    <string name="backup">数据备份</string>
+    <string name="backup_hint">使用导出CSV保存数据，使用导入CSV恢复数据。</string>
+    <string name="export_csv">导出为CSV</string>
+    <string name="import_csv">从CSV导入</string>
+    <string name="import_companies">从Admin导入公司</string>
+    <string name="companies_import_ok">公司导入成功</string>
+    <string name="companies_import_ok_count">成功导入%d个公司</string>
+    <string name="companies_import_empty">文件中未找到公司</string>
+    <string name="companies_import_already_present">所有公司已存在</string>
+    <string name="companies_import_err">导入公司时出错</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+    <string name="card_saved">卡片已保存</string>
+    <string name="card_updated">卡片已更新</string>
+    <string name="card_deleted">卡片已删除</string>
+    <string name="title_required">请输入标题</string>
+    <string name="front_required">请添加正面图片</string>
+    <string name="back_required">请添加背面图片</string>
+    <string name="camera_denied">相机权限被拒绝</string>
+    <string name="image_error">图片加载错误</string>
+    <string name="file_not_found">图片文件未找到</string>
+    <string name="export_ok">导出完成</string>
+    <string name="export_err">导出错误</string>
+    <string name="import_ok">导入完成</string>
+    <string name="import_err">导入错误</string>
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="barcode_card_generated">条形码卡片图片生成成功</string>
+    <string name="barcode_card_generating">正在生成条形码图片...</string>
+    <string name="title_changed_title">名称已更改</string>
+    <string name="title_changed_msg">您在加载背面图片后更改了名称。如果确认，您需要重新加载背面图片。</string>
+    <string name="title_changed_confirm">确认并重新加载</string>
+    <string name="title_changed_revert">取消更改</string>
+    <string name="back_cleared">背面图片已删除，请重新加载。</string>
+    <string name="nav_options">选项</string>
+    <string name="nav_coffee">请我喝咖啡</string>
+    <string name="search_hint">按名称搜索...</string>
+    <string name="options_saved">选项已保存</string>
+    <string name="opt_back_full_label">背面完整模式</string>
+    <string name="opt_back_full_help">如果启用，可在完整卡片和仅条形码之间选择。如果禁用，始终使用仅条形码模式。</string>
+    <string name="browser_not_found">未找到浏览器</string>
+    <string name="coffee_banner_text">想请我喝杯咖啡吗？☕</string>
+    <string name="nav_feedback">反馈 / 建议</string>
+    <string name="opt_separate_gallery_label">独立相册</string>
+    <string name="opt_separate_gallery_help">如果启用，询问是使用相机还是相册。如果禁用，直接进入相机。</string>
+    <string name="search_clear">清除搜索</string>
+    <string name="nav_backup_restore">Backup / Restore</string>
+    <string name="nav_manual">使用手册</string>
+    <string name="opt_show_presets_label">显示预设公司</string>
+    <string name="opt_show_presets_help">如果启用，添加菜单中显示FidelityAdmin创建的公司。如果禁用，直接进入新卡片流程。</string>
+    <string name="manual_text">FIDELITY CARDS — 使用手册
+
+🃏 添加卡片
+点击右下角的+按钮。
+
+📷 背面照片
+• 背面完整关闭：直接进入仅条形码模式的相机。
+• 背面完整开启：选择完整卡片或仅条形码。
+
+⭐ 收藏
+长按卡片以添加到收藏。过滤器在重启后保持。
+
+🔍 搜索
+点击放大镜按名称搜索。
+
+📤 备份
+菜单 → Backup &amp;amp; Restore → 导出为CSV。
+
+⚙️ 选项
+自定义应用行为。</string>
+    <string name="search_company_hint">搜索公司...</string>
+    <string name="manual_sec_add_title">添加卡片</string>
+    <string name="manual_sec_add_body">点击右下角的+按钮。如果有预设公司，从列表中选择——可以在顶部搜索栏按名称搜索。选择"新卡片"添加自定义卡片。</string>
+    <string name="manual_sec_back_title">背面照片</string>
+    <string name="manual_sec_back_body">背面完整关闭：直接进入仅条形码模式的相机。
+背面完整开启：选择完整卡片或仅条形码。
+仅条形码：应用检测代码并生成带公司名称和条形码的图像。</string>
+    <string name="manual_sec_fav_title">收藏</string>
+    <string name="manual_sec_fav_body">长按卡片访问上下文菜单。选择"添加到收藏"用⭐标记。过滤器在重启后保持。</string>
+    <string name="manual_sec_search_title">搜索</string>
+    <string name="manual_sec_search_body">点击工具栏中的放大镜🔍打开搜索栏。过滤器激活时放大镜变黄🟡。点击🗑️清除搜索。</string>
+    <string name="manual_sec_backup_title">Backup &amp; Restore</string>
+    <string name="manual_sec_backup_body">菜单 → Backup / Restore → 导出为CSV：保存所有卡片。从CSV导入：恢复卡片。如果已有卡片，可选择全部删除后导入、仅添加新卡片（不改动已有卡片），或全部保留（重复项变为 标题 2、标题 3…）。重复项按标题识别。</string>
+    <string name="manual_sec_company_title">预设公司</string>
+    <string name="manual_sec_company_body">使用FidelityAdmin应用创建预设公司。导出companies.json，然后在FidelityCards中菜单 → 导入公司。</string>
+    <string name="manual_sec_options_title">选项</string>
+    <string name="manual_sec_options_body">背面完整：启用以在完整卡片和仅条形码之间选择。
+独立相册：启用以显示相机/相册对话框。
+显示预设公司：启用以在+按钮显示公司列表。</string>
+    <string name="manual_sec_support_title">支持项目</string>
+    <string name="manual_sec_support_body">如果应用有用，请考虑请我喝咖啡！菜单 → 请我喝咖啡 → 选择金额（通过 Google Play 付款）。</string>
+    <string name="qr_card_generated">QR码卡片图片生成成功</string>
+    <string name="link_not_configured">开发者尚未配置此链接。</string>
+    <string name="import_mode_title">文件包含 %1$d 张卡片。如何处理已有的卡片？</string>
+    <string name="import_mode_replace_all">删除现有的 %1$d 张卡片并导入</string>
+    <string name="import_mode_keep_all">全部保留（重复项变为 标题 2、标题 3…）</string>
+    <string name="coffee_loading">正在连接 Google Play…</string>
+    <string name="coffee_choose">请我喝咖啡：选择金额</string>
+    <string name="coffee_unavailable">Google Play 不可用，或商品尚未启用。请稍后再试。</string>
+    <string name="coffee_thanks">非常感谢你请我喝咖啡！☕</string>
+    <string name="coffee_pending">付款等待确认中。先谢谢你！</string>
+    <string name="coffee_failed">购买失败。请稍后再试。</string>
+    <string name="import_mode_add_new">仅添加新卡片（%1$d 张）：已有卡片保持不变</string>
+    <string name="import_nothing_new">没有新卡片：未添加任何内容。</string>
+</resources>
