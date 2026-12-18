@@ -19,29 +19,71 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # Verifica anche che gradle-wrapper.jar sia quello ufficiale
       - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.2'
 
-      - name: Build debug APK
-        run: gradle assembleDebug --stacktrace
-
-      - name: Rename APK
+      - name: Leggi versione
         run: |
           VERSION=$(grep -oP 'versionName\s*=\s*"\K[^"]+' app/build.gradle.kts)
           echo "VERSION=$VERSION" >> $GITHUB_ENV
-          cp app/build/outputs/apk/debug/app-debug.apk "FidelCard-v${VERSION}-debug.apk"
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: FidelCard-apk
-          path: FidelCard-v*-debug.apk
+      # ---------- DEBUG ----------
+      - name: Build debug APK
+        run: ./gradlew assembleDebug --stacktrace
 
-      - name: Publish release
+      - name: Prepara APK debug
+        run: cp app/build/outputs/apk/debug/app-debug.apk "FidelCard-v${VERSION}-debug.apk"
+
+      - name: Pubblica release debug
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ env.VERSION }}-debug
           name: FidelCard v${{ env.VERSION }} (debug)
-          body: APK debug compilato automaticamente da GitHub Actions.
+          body: APK di debug compilato automaticamente da GitHub Actions.
           prerelease: true
           files: FidelCard-v*-debug.apk
+
+      # ---------- RELEASE ----------
+      - name: Ripristina keystore dai secrets
+        id: keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.FIDELCARD_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            echo "FIDELCARD_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> $GITHUB_ENV
+            echo "signed=true" >> $GITHUB_OUTPUT
+          else
+            echo "::warning::Secrets del keystore assenti: la release viene compilata ma NON firmata."
+            echo "signed=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Build release (APK + AAB)
+        env:
+          FIDELCARD_KEYSTORE_PASSWORD: ${{ secrets.FIDELCARD_KEYSTORE_PASSWORD }}
+          FIDELCARD_KEY_ALIAS: ${{ secrets.FIDELCARD_KEY_ALIAS }}
+          FIDELCARD_KEY_PASSWORD: ${{ secrets.FIDELCARD_KEY_PASSWORD }}
+        run: ./gradlew assembleRelease bundleRelease --stacktrace
+
+      - name: Pubblica release firmata
+        if: steps.keystore.outputs.signed == 'true'
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk "FidelCard-v${VERSION}.apk"
+          cp app/build/outputs/bundle/release/app-release.aab "FidelCard-v${VERSION}.aab"
+
+      - uses: softprops/action-gh-release@v2
+        if: steps.keystore.outputs.signed == 'true'
+        with:
+          tag_name: v${{ env.VERSION }}
+          name: FidelCard v${{ env.VERSION }}
+          body: |
+            Versione release firmata.
+            - `.apk`: da installare direttamente sul telefono
+            - `.aab`: da caricare su Google Play Console
+          files: |
+            FidelCard-v*.apk
+            FidelCard-v*.aab
+
+      - name: Rimuovi keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.jks"

@@ -18,8 +18,25 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Firma della release: i dati del keystore arrivano da variabili d'ambiente
+    // (in GitHub Actions dai secrets del repository). Il keystore non va mai nel repo.
+    val releaseKeystore = System.getenv("FIDELCARD_KEYSTORE_PATH")
+    signingConfigs {
+        if (releaseKeystore != null) {
+            create("release") {
+                storeFile = file(releaseKeystore)
+                storePassword = System.getenv("FIDELCARD_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("FIDELCARD_KEY_ALIAS")
+                keyPassword = System.getenv("FIDELCARD_KEY_PASSWORD")
+            }
+        }
+    }
+
     buildTypes {
         getByName("release") {
+            if (releaseKeystore != null) {
+                signingConfig = signingConfigs.getByName("release")
+            }
             isMinifyEnabled = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),

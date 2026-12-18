@@ -7,3 +7,7 @@
 /captures
 .externalNativeBuild
 .cxx
+
+# Keystore di firma: mai nel repository
+*.jks
+*.keystore
